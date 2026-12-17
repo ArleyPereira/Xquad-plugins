@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "xquad",
   "displayName": "Xquad",
-  "version": "1.0.3",
-  "description": "Trabalhe com os quadros do Xquad conversando: inicie, conclua e crie cards e veja o status do quadro. Login pelo Xquad, sem token.",
+  "version": "1.0.4",
+  "description": "Work on your Xquad Kanban boards by chatting: start, finish and create cards, see the board status and attach files. Sign in with Xquad, no token.",
   "author": {
     "name": "Xquad",
     "url": "https://xquad.app"
