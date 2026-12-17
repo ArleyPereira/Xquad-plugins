@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "xquad",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Trabalhe com os quadros do Xquad conversando: inicie, conclua e crie cards e veja o status do quadro. Login pelo Xquad, sem token.",
   "author": {
     "name": "Xquad",
@@ -98,7 +98,7 @@
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Primeira versão: status do quadro, criar, iniciar e concluir cards, e anexar arquivos, com login pelo Xquad.",
+        "release_notes": "1.0.3: o roteiro de anexar arquivos traz o comando de envio completo, e o Xquad devolve só o link de envio.",
         "translations": {
           "en-US": {
             "subtitle": "Xquad Kanban boards",
