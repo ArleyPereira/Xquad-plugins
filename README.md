@@ -11,13 +11,13 @@ O login é pelo próprio Xquad (OAuth): sem token para copiar.
 
 | Skill | Exemplos de frase | O que faz |
 | --- | --- | --- |
-| `iniciar-card` | "iniciei o APP-12", "pega o 12" | Move para a coluna de desenvolvimento (o cronômetro começa), sugere a branch e resume o que fazer |
-| `concluir-card` | "terminei o APP-12" | Comenta o que mudou e como testar, com o link do PR, e move para a próxima coluna |
-| `criar-card` | "cria um card para o erro do login" | Título, descrição com problema, solução e testes, etiquetas, versão e responsável |
-| `status-do-quadro` | "como está o quadro?" | O que está em andamento, em teste e pronto |
-| `anexar-arquivo` | "anexa esse print no APP-12" | Envia o arquivo do disco direto para o card ou a página |
+| `start-card` | "iniciei o APP-12", "pega o 12", "start card APP-12" | Move para a coluna de desenvolvimento (o cronômetro começa), sugere a branch e resume o que fazer |
+| `finish-card` | "terminei o APP-12", "done with APP-12" | Comenta o que mudou e como testar, com o link do PR, e move para a próxima coluna |
+| `create-card` | "cria um card para o erro do login", "create a card for..." | Título, descrição com problema, solução e testes, etiquetas, versão e responsável |
+| `board-status` | "como está o quadro?", "board status" | O que está em andamento, em teste e pronto |
+| `attach-file` | "anexa esse print no APP-12", "attach this screenshot to APP-12" | Envia o arquivo do disco direto para o card ou a página |
 
-As skills seguem as convenções do seu espaço (coluna de desenvolvimento, etiquetas, versões e páginas de workflow), então servem para qualquer quadro.
+As skills seguem as convenções do seu espaço (coluna de desenvolvimento, etiquetas, versões e páginas de workflow), então servem para qualquer quadro. Os roteiros estão em inglês, mas o agente responde no idioma em que você escreve e escreve cards, comentários e páginas no idioma do espaço.
 
 ## Instalar
 
@@ -64,13 +64,13 @@ O comando `codex` vem com o app do ChatGPT (`/Applications/ChatGPT.app/Contents/
 
 Xquad is a Kanban project manager (https://xquad.app). This plugin connects your AI agent to your Xquad boards through Xquad's remote MCP server (`https://xquad.app/api/mcp`), with OAuth sign-in: no API token to copy. It also adds skills, triggered by plain conversation:
 
-- **iniciar-card** (start a card): moves it to the board's development column, which starts the time tracker, and suggests a branch name.
-- **concluir-card** (finish a card): comments what changed and how to test it, with the PR link, and moves the card forward.
-- **criar-card** (create a card): title and description with problem, solution and tests, following the space's label conventions.
-- **status-do-quadro** (board status): what is in progress, in testing and done.
-- **anexar-arquivo** (attach a file): uploads a local file to a card or page through a short-lived upload URL.
+- **start-card**: moves it to the board's development column, which starts the time tracker, and suggests a branch name.
+- **finish-card**: comments what changed and how to test it, with the PR link, and moves the card forward.
+- **create-card**: title and description with problem, solution and tests, following the space's label conventions.
+- **board-status**: what is in progress, in testing and done.
+- **attach-file**: uploads a local file to a card or page through a short-lived upload URL.
 
-The skills read each space's own conventions (development column, labels, versions, workflow pages), so they work with any board. The first time a tool is used, your client asks you to sign in to Xquad and click **Permitir** (Allow).
+The skills read each space's own conventions (development column, labels, versions, workflow pages), so they work with any board. The agent replies in the language you write in, and writes cards, comments and pages in the space's language. The first time a tool is used, your client asks you to sign in to Xquad and click **Permitir** (Allow).
 
 Privacy policy: https://xquad.app/privacy · Terms: https://xquad.app/terms
 
@@ -90,9 +90,9 @@ assets/                    ícone (PNG)
 
 Dúvidas, problemas ou pedidos: **contact@xquad.app**. Vulnerabilidades: veja [SECURITY.md](SECURITY.md).
 
-O plugin só conversa com o Xquad (`https://xquad.app/api/mcp`): lê e altera os seus quadros com as mesmas permissões que você tem na tela. O skill `anexar-arquivo` envia o arquivo que você indicar para o Xquad com `curl`. Nada é enviado a outros serviços. Privacidade: https://xquad.app/privacy
+O plugin só conversa com o Xquad (`https://xquad.app/api/mcp`): lê e altera os seus quadros com as mesmas permissões que você tem na tela. O skill `attach-file` envia o arquivo que você indicar para o Xquad com `curl`. Nada é enviado a outros serviços. Privacidade: https://xquad.app/privacy
 
-Support: **contact@xquad.app**. The plugin only talks to Xquad (`https://xquad.app/api/mcp`); the `anexar-arquivo` skill uploads the file you point to with `curl`, to Xquad only.
+Support: **contact@xquad.app**. The plugin only talks to Xquad (`https://xquad.app/api/mcp`); the `attach-file` skill uploads the file you point to with `curl`, to Xquad only.
 
 ## Licença
 
